@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="LambdaTest Parallel Suite" parallel="tests" thread-count="2">
+
+    <test name="Chrome_Windows_Test">
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="version" value="128.0"/>
+        <parameter name="os" value="Windows 10"/>
+        <parameter name="testName" value="Chrome Windows Scenario"/>
+        <classes>
+            <class name="com.lambdatest.tests.LambdaTestScenario"/>
+        </classes>
+    </test>
+
+    <test name="Edge_Mac_Test">
+        <parameter name="browser" value="MicrosoftEdge"/>
+        <parameter name="version" value="127.0"/>
+        <parameter name="os" value="macOS Ventura"/>
+        <parameter name="testName" value="Edge Mac Scenario"/>
+        <classes>
+            <class name="com.lambdatest.tests.LambdaTestScenario"/>
+        </classes>
+    </test>
+
+</suite>
